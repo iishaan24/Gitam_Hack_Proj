@@ -1,0 +1,98 @@
+[
+  {
+    "id": "seed-nasa-moon",
+    "title": "Earth has one natural moon",
+    "source": "NASA",
+    "domain": "nasa.gov",
+    "url": "https://science.nasa.gov/moon/",
+    "content": "NASA explains that Earth has one natural satellite, the Moon. There is no scientific evidence that Earth has two moons.",
+    "summary": "NASA states that Earth has one natural moon and no evidence supports the claim of two moons.",
+    "trust_score": 99,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "astronomy"
+  },
+  {
+    "id": "seed-cdc-vaccines-autism",
+    "title": "Vaccines do not cause autism",
+    "source": "CDC",
+    "domain": "cdc.gov",
+    "url": "https://www.cdc.gov/vaccinesafety/concerns/autism.html",
+    "content": "The CDC states that studies have shown no link between vaccines and autism. Claims that vaccines cause autism are unsupported by evidence.",
+    "summary": "CDC says vaccines do not cause autism and extensive studies have found no link.",
+    "trust_score": 98,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "health"
+  },
+  {
+    "id": "seed-who-smoking",
+    "title": "Smoking is harmful to health",
+    "source": "WHO",
+    "domain": "who.int",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco",
+    "content": "The World Health Organization states that tobacco kills more than 8 million people a year and smoking harms nearly every organ of the body.",
+    "summary": "WHO identifies smoking and tobacco use as a major cause of preventable death and disease.",
+    "trust_score": 98,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "health"
+  },
+  {
+    "id": "seed-noaa-climate",
+    "title": "Climate records show long-term warming",
+    "source": "NOAA",
+    "domain": "noaa.gov",
+    "url": "https://www.noaa.gov/climate",
+    "content": "NOAA reports long-term warming trends across multiple datasets and explains how climate records are measured and compared.",
+    "summary": "NOAA provides long-term climate records that show warming trends.",
+    "trust_score": 97,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "climate"
+  },
+  {
+    "id": "seed-nih-peer-review",
+    "title": "Peer-reviewed evidence matters in medicine",
+    "source": "NIH",
+    "domain": "nih.gov",
+    "url": "https://www.nih.gov/health-information",
+    "content": "NIH publishes health information based on peer-reviewed research and warns that conclusions should be grounded in evidence, not rumor or social media posts.",
+    "summary": "NIH emphasizes evidence-based medicine and peer-reviewed research.",
+    "trust_score": 96,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "health"
+  },
+  {
+    "id": "seed-reuters-facts",
+    "title": "Reuters fact checks rely on verified reporting",
+    "source": "Reuters",
+    "domain": "reuters.com",
+    "url": "https://www.reuters.com/fact-check/",
+    "content": "Reuters fact checks rely on verified reporting, primary sources, and direct evidence. Unsupported claims are not treated as factual without corroboration.",
+    "summary": "Reuters fact-checking uses verified reporting and direct evidence.",
+    "trust_score": 95,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "fact-check"
+  },
+  {
+    "id": "seed-ap-news",
+    "title": "AP News reporting relies on corroboration",
+    "source": "AP",
+    "domain": "apnews.com",
+    "url": "https://apnews.com/",
+    "content": "Associated Press reporting uses corroboration and editorial standards to verify claims before publication.",
+    "summary": "AP emphasizes corroborated reporting and editorial standards.",
+    "trust_score": 95,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "news"
+  },
+  {
+    "id": "seed-nature-methods",
+    "title": "Scientific claims require reproducible evidence",
+    "source": "Nature",
+    "domain": "nature.com",
+    "url": "https://www.nature.com/",
+    "content": "Nature publishes research that is evaluated for reproducibility, rigor, and evidence quality before acceptance.",
+    "summary": "Nature requires rigorous evidence and reproducibility for scientific claims.",
+    "trust_score": 94,
+    "published_at": "2024-01-01T00:00:00Z",
+    "category": "science"
+  }
+]
